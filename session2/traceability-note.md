@@ -4,8 +4,8 @@
 |---|---|
 | Change request / Issue | #1 https://github.com/valerieumbn/scm-lab-evidence/issues/1 |
 | Branch | issue-1-traceability-template |
-| Pull request | Pending |
-| Reviewer / review evidence | Pending |
-| Merge result | Pending |
+| Pull request | #2 https://github.com/valerieumbn/scm-lab-evidence/pull/2 |
+| Reviewer / review evidence | valerieumbn, Comment, 2026-12-01, https://github.com/valerieumbn/scm-lab-evidence/pull/2 |
+| Merge result | Merged into main, merge commit 6ecc0bb, 2026-12-01 |
 | Affected files | session2/traceability-note.md |
-| Verification | Check that all required traceability fields are included in this file |
+| Verification | Confirmed that the file exists and contains all required traceability fields |
